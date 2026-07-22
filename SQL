@@ -1,0 +1,36 @@
+CREATE TABLE IF NOT EXISTS SalesMan(
+    Salesman_id TEXT PRIMARY KEY,
+    name TEXT,
+    city TEXT,
+    Commission REAL
+    );
+
+INSERT INTO SalesMan(Salesman_id, name, city, Commission) VALUES
+('1001', 'James Hoog', 'New York', 0.15),
+('1002', 'Nail Knite', 'Paris', 0.13),
+('1003', 'Pit Alex', 'London', 0.11),
+('1004', 'Mc Lyon', 'Paris', 0.14),
+('1005', 'Paul Adam', 'Rome', 0.13),
+('1006', 'Allen Brown', 'London', 0.15);
+
+SELECT * FROM SalesMan;
+
+CREATE TABLE IF NOT EXISTS Orders(
+    ord_no TEXT PRIMARY KEY,
+    purch_amt REAL,
+    ord_date TEXT,
+    customer_id TEXT,
+    Salesman_id TEXT
+    );
+
+INSERT INTO (Orders(ord_no, purch_amt, ord_date, customer_id, Salesman_id) VALUES
+('70001', 150.5, '2024-06-01', '3001', '1001'),
+('70002', 270.65, '2024-06-02', '3002', '1002'),
+('70003', 65.26, '2024-06-03', '3003', '1003'),
+('70004', 110.5, '2024-06-04', '3004', '1004'),
+('70005', 948.5, '2024-06-05', '3005', '1005'),
+('70006', 2400.6, '2024-06-06', '3006', '1006');
+
+SELECT * FROM Orders;
+SELECT name, Commission
+ FROM SalesMan;
